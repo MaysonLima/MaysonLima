@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Mayson Lima — Desenvolvimento de software">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e1420"/><stop offset="1" stop-color="#281b27"/></linearGradient>
+    <radialGradient id="glow" cx=".91" cy=".4" r=".72"><stop stop-color="#b1496c" stop-opacity=".26"/><stop offset="1" stop-color="#b1496c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6a3b3"/><stop offset="1" stop-color="#ad627b"/></linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#c1a7b5" opacity=".14"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="280" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect width="1200" height="280" fill="url(#glow)"/>
+    <path d="M762 0H1200V280H762z" fill="url(#dots)"/>
+    <path d="M795 280L1037 0M868 280L1110 0M942 280L1184 0" stroke="#cf85a1" stroke-opacity=".14"/>
+    <rect x="0" y="0" width="8" height="280" fill="url(#line)"/>
+    <g fill="none" stroke="url(#line)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M897 197V84l67 78 67-78v113"/>
+      <path d="M1061 84v113h64"/>
+    </g>
+    <circle cx="1143" cy="197" r="5" fill="#f6a3b3"/>
+    <text x="52" y="61" fill="#f2a3b9" font-family="Arial,sans-serif" font-size="20" letter-spacing="3" font-weight="700">OLÁ, EU SOU</text>
+    <text x="49" y="139" fill="#fff7f6" font-family="Arial,sans-serif" font-size="76" letter-spacing="-3" font-weight="700">Mayson Lima</text>
+    <text x="54" y="181" fill="#d5c9d2" font-family="Arial,sans-serif" font-size="29">Desenvolvimento de software &amp; produtos digitais</text>
+    <path d="M54 210H690" stroke="#a67e90" stroke-opacity=".35"/>
+    <circle cx="61" cy="240" r="5" fill="#91d8b0"/>
+    <text x="76" y="247" fill="#e2d5dd" font-family="Arial,sans-serif" font-size="20">Estudante de ADS na PUC Minas · Aberto a estágios</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="279" rx="24" fill="none" stroke="#c6a3b9" stroke-opacity=".23"/>
+</svg>
