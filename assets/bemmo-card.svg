@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="244" viewBox="0 0 600 244" role="img" aria-label="Bemmo — SaaS de gestão e agendamento para profissionais do bem-estar">
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#132c2a"/><stop offset="1" stop-color="#14201f"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b3d7c2" opacity=".15"/></pattern></defs>
+  <rect x=".5" y=".5" width="599" height="243" rx="18" fill="url(#b)" stroke="#497267"/>
+  <rect x="390" y="20" width="190" height="204" rx="10" fill="url(#dots)"/>
+  <text x="28" y="38" fill="#a0d5b7" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.4">SAAS · EM DESENVOLVIMENTO</text>
+  <text x="27" y="91" fill="#f2fff7" font-family="Arial,sans-serif" font-size="51" font-weight="700" letter-spacing="-2">Bemmo</text>
+  <text x="29" y="125" fill="#d1e3da" font-family="Arial,sans-serif" font-size="20">Gestão e agendamento online</text>
+  <text x="29" y="151" fill="#d1e3da" font-family="Arial,sans-serif" font-size="20">para profissionais do bem-estar.</text>
+  <path d="M29 173H356" stroke="#83bd9d" stroke-opacity=".3"/>
+  <text x="29" y="200" fill="#a0d5b7" font-family="Arial,sans-serif" font-size="17">React · Node.js · PostgreSQL · Prisma</text>
+  <g transform="translate(411 55)">
+    <rect width="148" height="125" rx="12" fill="#0d1f1c" stroke="#74b997"/>
+    <path d="M0 31H148" stroke="#74b997" stroke-opacity=".6"/>
+    <path d="M31 0V17M117 0V17" stroke="#a0d5b7" stroke-width="6" stroke-linecap="round"/>
+    <g fill="#496c5a"><rect x="15" y="43" width="22" height="19" rx="4"/><rect x="46" y="43" width="22" height="19" rx="4"/><rect x="77" y="43" width="22" height="19" rx="4"/><rect x="108" y="43" width="22" height="19" rx="4"/><rect x="15" y="72" width="22" height="19" rx="4"/><rect x="46" y="72" width="22" height="19" rx="4"/><rect x="108" y="72" width="22" height="19" rx="4"/><rect x="15" y="101" width="22" height="10" rx="3"/><rect x="46" y="101" width="22" height="10" rx="3"/></g>
+    <rect x="77" y="72" width="22" height="19" rx="4" fill="#a0d5b7"/>
+    <path d="M82 81l4 4 8-8" fill="none" stroke="#163a2b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M550 211h19m-7-7 7 7-7 7" stroke="#a0d5b7" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
