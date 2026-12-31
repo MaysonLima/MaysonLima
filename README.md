@@ -1,41 +1,61 @@
+<h1 align="center">Mayson Lima</h1>
+
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Mayson Lima — Desenvolvimento de software e produtos digitais. Estudante de ADS na PUC Minas, aberto a estágios." width="100%" />
+  <b>Desenvolvimento de software · Full Stack · IA aplicada</b>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/maysonlima/"><img src="https://img.shields.io/badge/LinkedIn-202633?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://maysonlima.github.io/Portfolio-Mayson-Lima-dos-Santos/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-AD617A?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfólio" /></a>
-  <a href="mailto:maysonlima021@gmail.com"><img src="https://img.shields.io/badge/E--mail-202633?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="E-mail" /></a>
+  <a href="https://www.linkedin.com/in/maysonlima/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://maysonlima.github.io/Portfolio-Mayson-Lima-dos-Santos/">Portfólio</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:maysonlima021@gmail.com">E-mail</a>
 </p>
 
-Sou graduando em **Análise e Desenvolvimento de Sistemas na PUC Minas** e participo do Acelera Dev da PdA. Desenvolvo aplicações full stack e gosto de transformar problemas reais em produtos, explorando interfaces, APIs, bancos de dados, automação e inteligência artificial.
+---
 
-## Projetos em destaque
+## Sobre mim
 
-<p align="center">
-  <a href="https://github.com/MaysonLima/Bemmo-Showcase"><img src="./assets/bemmo-card.svg" width="400" alt="Bemmo (em desenvolvimento) — SaaS de gestão e agendamento para profissionais do bem-estar. React, Node.js, PostgreSQL e Prisma. Ver showcase técnico." /></a>
-  <a href="https://github.com/MaysonLima/HirePilot-Showcase"><img src="./assets/hirepilot-card.svg" width="400" alt="HirePilot (MVP local) — Organizador de candidaturas com Kanban e armazenamento local. React, TypeScript, FastAPI e SQLite. Ver repositório." /></a>
-</p>
+Estudante de **Análise e Desenvolvimento de Sistemas na PUC Minas**, desenvolvo aplicações web e exploro o uso de inteligência artificial e automação para resolver problemas reais.
 
-- **[AI Lead Qualifier](https://github.com/MaysonLima/AI-Lead-Qualifier)** — Qualificação de leads com API REST, React e integração com IA.
-- **[Sermo](https://github.com/MaysonLima/Sermo)** — Protótipo de rede social com React e Tailwind CSS.
-- **[DataHunter](https://github.com/MaysonLima/DataHunter)** — Projeto inicial de engenharia de dados em Python.
-- **[TaskManager](https://github.com/MaysonLima/TaskManager_App)** — Gerenciador de tarefas desenvolvido com HTML, CSS e JavaScript.
+Tenho interesse em todo o ciclo de desenvolvimento: da concepção do produto e experiência do usuário à arquitetura de APIs, persistência de dados e qualidade do software. Atualmente, busco oportunidades de estágio em tecnologia.
 
-[Ver todos os repositórios](https://github.com/MaysonLima?tab=repositories)
+## Projetos selecionados
+
+### [Bemmo](https://github.com/MaysonLima/Bemmo-Showcase) · SaaS
+
+Plataforma de gestão e agendamento para profissionais do bem-estar, com catálogo de serviços, disponibilidade e gestão de reservas.
+
+`React` `Node.js` `PostgreSQL` `Prisma`
+
+**Em desenvolvimento ativo** · [Vitrine técnica](https://github.com/MaysonLima/Bemmo-Showcase)
+
+### [HirePilot](https://github.com/MaysonLima/HirePilot-Showcase) · Produtividade
+
+Aplicação local para organizar candidaturas e acompanhar processos seletivos, com Kanban, filtros, exportação CSV e persistência local.
+
+`React` `TypeScript` `Python` `FastAPI` `SQLite`
+
+**MVP publicado** · [Código e documentação](https://github.com/MaysonLima/HirePilot-Showcase)
+
+### [AI Lead Qualifier](https://github.com/MaysonLima/AI-Lead-Qualifier) · Inteligência artificial
+
+Aplicação que demonstra a qualificação de leads comerciais com IA, retornando pontuação, justificativa e sugestão de abordagem através de uma API REST.
+
+`JavaScript` `Node.js` `Express` `React` `OpenAI API`
+
+**Projeto de portfólio** · [Código-fonte](https://github.com/MaysonLima/AI-Lead-Qualifier)
+
+[Explorar outros repositórios →](https://github.com/MaysonLima?tab=repositories)
 
 ## Tecnologias e ferramentas
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,python,fastapi,postgres,prisma,sqlite,git,github,linux&amp;theme=dark&amp;perline=7" alt="JavaScript, TypeScript, React, Node.js, Express, Python, FastAPI, PostgreSQL, Prisma, SQLite, Git, GitHub e Linux" />
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,python,fastapi,java,postgres,prisma,sqlite,git,github,linux&amp;perline=7" alt="JavaScript, TypeScript, React, Node.js, Express, Python, FastAPI, Java, PostgreSQL, Prisma, SQLite, Git, GitHub e Linux" />
 </p>
 
-## Trajetória
+## Formação e experiência
 
-- **PUC Minas** — Análise e Desenvolvimento de Sistemas, em andamento.
+- **PUC Minas** — Análise e Desenvolvimento de Sistemas.
 - **Neoenergia Coelba** — Experiência profissional em atendimento, análise documental e processos operacionais.
 - **Fluency Academy** — Inglês intermediário, em desenvolvimento.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/maysonlima/">Vamos conversar?</a>
-</p>
